@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 # Copyright 2017 The Authors. All Rights Reserved.
-# License: MIT.
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 # Author: acrazing <joking.young@gmail.com>.
 # File: setup.
 from setuptools import setup
@@ -19,7 +19,7 @@ setup(
     url='https://github.com/acrazing/dbapi',
     author='acrazing',
     author_email='joking.young@gmail.com',
-    license='MIT',
+    license='LicenseRef-MITNC-1.0',
     keywords='豆瓣 douban 豆瓣小组 api',
     long_description=desc,
     long_description_content_type='text/markdown',
